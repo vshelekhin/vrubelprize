@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru" class="postcard">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#fff7e6">
+  <title>Акварельное воскресенье · 20 декабря | Собака-Рисовака</title>
+  <meta name="description" content="Пять онлайн-мастер-классов по акварели с художниками школы «Собака-Рисовака» в честь финала Премии Михаила Врубеля. Начало 20 декабря в 13:00 по Москве.">
+  <link rel="icon" href="../assets/postcard.svg" type="image/svg+xml">
+  <link rel="preload" href="../assets/fonts/roboto-condensed-cyrillic-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../assets/fonts/golos-text-cyrillic-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../common.css">
+  <link rel="stylesheet" href="../postcard.css">
+  <script src="../program.js" defer></script>
+  <script src="../registration.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="hero" aria-labelledby="main-title">
+      <div class="wrap">
+        <img class="collage" alt="" src="../assets/collage.webp" srcset="../assets/collage-sm.webp 780w, ../assets/collage.webp 1254w" sizes="(max-width: 700px) 90vw, (max-width: 1280px) 67vw, 860px" width="1254" height="1254" fetchpriority="high">
+        <header class="masthead">
+          <a href="https://sobakarisovaka.ru/" target="_blank" rel="noopener">Собака-Рисовака</a>
+          <a href="https://vrubelprize.ru/" target="_blank" rel="noopener">Премия Михаила Врубеля</a>
+        </header>
+        <div class="invitation">
+          <p class="date"><time datetime="2026-12-20T13:00:00+03:00">20 декабря · 13:00 мск</time> · Онлайн</p>
+          <h1 id="main-title"><span>Акварельное</span> <em>воскресенье</em></h1>
+          <p class="intro">5 мастер-классов <span>с художниками школы</span> <span>«Собака-Рисовака»</span></p>
+          <form class="signup" data-registration="top" method="dialog" novalidate aria-label="Запись на мастер-классы">
+          <input type="email" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="254" inputmode="email">
+          <button type="submit" class="cta" aria-haspopup="dialog">Записаться на мастер-классы</button>
+        </form>
+        </div>
+      </div>
+      <div class="dedication">
+        <p>В честь финала Премии Михаила Врубеля приглашаем вас провести день с акварелью!</p>
+      </div>
+    </section>
+    <section class="programme" id="programme" aria-labelledby="programme-heading">
+      <div class="wrap">
+        <div class="programme-header">
+          <h2 id="programme-heading">Что и с кем рисуем</h2>
+          <p>Время московское</p>
+        </div>
+        <ul class="classes" aria-label="Расписание мастер-классов"></ul>
+        <noscript>Чтобы посмотреть программу и записаться, включите JavaScript в браузере.</noscript>
+      </div>
+    </section>
+    <section class="closing" aria-labelledby="end-title">
+      <div class="wrap">
+        <img class="sheep" src="../assets/sheep.webp" alt="" width="1000" height="667" loading="lazy">
+        <h2 class="closing-title" id="end-title"><span>Акварельное</span> <em>воскресенье</em></h2>
+        <p class="date"><time datetime="2026-12-20T13:00:00+03:00">20 декабря · 13:00 мск</time></p>
+        <form class="signup" data-registration="bottom" method="dialog" novalidate aria-label="Запись на мастер-классы">
+          <input type="email" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="254" inputmode="email">
+          <button type="submit" class="cta" aria-haspopup="dialog">Записаться на мастер-классы</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <dialog class="viewer" aria-labelledby="art-title">
+    <button class="dismiss" type="button" aria-label="Закрыть" autofocus></button>
+    <figure>
+      <div class="art"><img alt=""></div>
+      <figcaption>
+        <p class="artist"></p>
+        <h2 id="art-title"></h2>
+        <p class="description"></p>
+        <div class="pager">
+          <button type="button" aria-label="Предыдущий мастер-класс" data-step="-1">←</button>
+          <span aria-live="polite"></span>
+          <button type="button" aria-label="Следующий мастер-класс" data-step="1">→</button>
+        </div>
+      </figcaption>
+    </figure>
+  </dialog>
+  <dialog class="signup-info" aria-labelledby="signup-title">
+    <button class="dismiss" type="button" aria-label="Закрыть" autofocus></button>
+    <h2 id="signup-title">Запись откроется чуть позже</h2>
+    <p>А пока выберите, что хотите нарисовать 20 декабря.</p>
+    <a class="cta" href="#programme">Посмотреть программу</a>
+  </dialog>
+</body>
+</html>

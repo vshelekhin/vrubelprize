@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 380" preserveAspectRatio="none">
+ <defs>
+   <linearGradient id="warm" x2=".35" y2="1"><stop stop-color="#fff3d8"/><stop stop-color="#fff9ef" offset=".62"/><stop stop-color="#fff3d8" offset="1"/></linearGradient>
+ </defs>
+ <path d="M15 1h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8a7 7 0 0 0 14 0h8h8q3 13 14 16v346q-12 0-14 16h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8a7 7 0 0 0 -14 0h-8h-8q-3-13-14-16V17Q12 15 15 1Z" stroke="#d4aa76" stroke-width=".8" fill="url(#warm)"/>
+ <circle cx="100" cy="15" r="7.5" stroke="#cda977" fill="#fff9e9"/>
+</svg>
