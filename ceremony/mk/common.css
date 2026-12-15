@@ -1,0 +1,160 @@
+@font-face {
+  font-family: "Golos";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/golos-text-cyrillic-normal.woff2") format("woff2");
+  unicode-range: U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116;
+}
+@font-face {
+  font-family: "Golos";
+  font-style: normal;
+  font-weight: 400 900;
+  font-display: swap;
+  src: url("assets/fonts/golos-text-latin-normal.woff2") format("woff2");
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+* { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); font-family: Golos, Arial, sans-serif; }
+body, h1, h2, h3, p, ul, figure { margin: 0; }
+body { -webkit-font-smoothing: antialiased; }
+main { overflow: clip; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+input, button { margin: 0; font: inherit; color: inherit; }
+button, .cta { cursor: pointer; border: 0; }
+button, a, input { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 3px solid var(--focus); outline-offset: 4px; }
+.wrap, .dedication { margin-inline: auto; max-width: var(--max); container-type: inline-size; position: relative; }
+.masthead {
+  position: absolute;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.masthead a { white-space: nowrap; }
+.masthead a:hover { text-decoration: underline; text-underline-offset: .15em; text-decoration-thickness: 1px; }
+.invitation, .signup, .date, h1, h2 { position: relative; }
+.date { white-space: nowrap; }
+.signup { display: flex; align-items: stretch; }
+.signup input, .cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 0;
+  min-height: 44px;
+  line-height: 1.15;
+  padding: .8em 1em;
+  font-family: Golos, Arial, sans-serif;
+  text-align: center;
+  border-radius: var(--radius);
+}
+.signup input {
+  text-align: left;
+  border: 1px solid transparent;
+  background: #fffaf4;
+  color: #141c23;
+  font-size: 16px;
+}
+.signup input::placeholder { opacity: 1; color: #535464; }
+.cta {
+  color: var(--button-ink);
+  background: var(--button);
+  text-decoration: none;
+  transition: filter .2s, transform .2s, box-shadow .2s;
+}
+.cta:active { transform: translateY(1px); }
+.classes { list-style: none; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; }
+.classes li { min-width: 0; position: relative; }
+.lesson {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+.picture { width: 100%; display: block; overflow: hidden; }
+.picture img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s;
+}
+.lesson h3 { text-wrap: balance; }
+.byline { display: block; }
+html:has(dialog[open]) { overflow: hidden; }
+dialog {
+  --frame: clamp(14px, 2.4vw, 36px);
+  position: fixed;
+  margin: auto;
+  background: var(--paper);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  padding: 0;
+  border-radius: 20px;
+  box-shadow: 0 18px 90px #00102c4a;
+  max-width: calc(100vw - 24px);
+  max-height: 92vh;
+  max-height: 92dvh;
+  overscroll-behavior: contain;
+}
+dialog::backdrop { background: rgba(1, 10, 23, .79); }
+.dismiss, .pager button {
+  background: var(--paper);
+  color: var(--ink);
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  font: 24px/1 Arial, sans-serif;
+}
+.dismiss {
+  position: absolute;
+  z-index: 2;
+  right: 12px;
+  top: 12px;
+  display: grid;
+  place-items: center;
+}
+.dismiss:before, .dismiss:after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+  width: 17px;
+  height: 1.6px;
+  transform: rotate(45deg);
+}
+.dismiss:after { transform: rotate(-45deg); }
+.viewer { width: min(94vw, 990px); }
+.viewer figure { display: grid; grid-template-columns: 55% 45%; align-items: center; }
+.art { padding: var(--frame); background: var(--art-bg); }
+.art img { width: 100%; height: min(68vh, 640px); object-fit: contain; }
+.viewer figcaption { padding: 62px var(--frame) 36px; }
+.viewer .artist { color: var(--accent); font: 600 clamp(14px, 1.4vw, 17px)/1.4 Golos, sans-serif; }
+dialog h2 { font: var(--modal-title); font-size: clamp(32px, 3.8vw, 50px); text-wrap: balance; }
+.viewer h2 { margin: 14px 0 20px; }
+dialog p { font: 400 clamp(16px, 1.4vw, 18px)/1.5 Golos, sans-serif; }
+.pager { display: flex; align-items: center; gap: 16px; margin-top: 30px; font: 15px Golos, sans-serif; }
+.signup-info { padding: 62px 32px 38px; width: min(480px, 94vw); text-align: center; }
+.signup-info p { margin: 20px auto 28px; max-width: 30ch; text-wrap: balance; }
+.signup-info .cta { font-size: 16px; padding: 1em 1.4em; }
+@media (hover: hover) {
+  .lesson:hover img { transform: scale(1.055); }
+  .cta:hover { filter: brightness(1.07); transform: translateY(-2px); box-shadow: 0 5px 16px #30180024; }
+  .dismiss:hover, .pager button:hover { color: var(--button-ink); background: var(--button); }
+}
+@media (max-width: 700px) {
+  .signup input, .signup .cta { height: 49px; font-size: 16px; }
+  .signup { flex-direction: column; gap: 10px; }
+  .viewer { width: min(92vw, 465px); }
+  .viewer figure { display: block; }
+  .art img { height: 43vh; height: 43dvh; }
+  .viewer figcaption { text-align: center; padding: 18px 18px 22px; }
+  .viewer h2 { font-size: 31px; margin: 6px 0 10px; }
+  .viewer .description { font-size: 15px; }
+  .pager { justify-content: center; margin-top: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
+}
