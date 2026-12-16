@@ -174,8 +174,8 @@ h1::after { position: relative; top: .48cqw; }
 }
 .picture { aspect-ratio: .95; border-radius: .95cqw; background: #ffefd5; }
 .picture img { object-position: center; }
-.lesson.renne img { object-position: center 63%; }
-.lesson.vavilina img { object-position: center 61%; }
+.lesson.renne .picture img { object-position: center 63%; }
+.lesson.vavilina .picture img { object-position: center 61%; }
 .lesson time { margin-top: 1cqw; color: var(--accent); font-weight: 850; font-size: 3.36cqw; line-height: 1.05; }
 .lesson h3 { margin-top: .68cqw; color: #1c110a; font: 850 2.62cqw/1.03 var(--display); letter-spacing: -.017em; }
 .byline { font-size: 1.58cqw; margin-top: 1.05cqw; font-weight: 490; letter-spacing: -.036em; }

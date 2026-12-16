@@ -83,6 +83,38 @@ button, a, input { -webkit-tap-highlight-color: transparent; }
 }
 .lesson h3 { text-wrap: balance; }
 .byline { display: block; }
+.person {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .45em;
+  text-align: left;
+}
+.byline .person-name { width: min-content; }
+.portrait {
+  position: relative;
+  overflow: hidden;
+  flex: none;
+  width: 2.45em;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--paper);
+  box-shadow: 0 0 0 1px var(--line);
+}
+.portrait img {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: var(--zoom);
+  max-width: none;
+  height: auto;
+  transform: translate(var(--x), var(--y));
+}
+.portrait-samolinov { --zoom: 157%; --x: -46%; --y: -33%; }
+.portrait-haykov { --zoom: 196%; --x: -42%; --y: -34%; }
+.portrait-vlasova { --zoom: 330%; --x: -57%; --y: -41%; }
+.portrait-renne { --zoom: 136%; --x: -52%; --y: -49%; }
+.portrait-vavilina { --zoom: 216%; --x: -49%; --y: -33%; }
 html:has(dialog[open]) { overflow: hidden; }
 dialog {
   --frame: clamp(14px, 2.4vw, 36px);
@@ -132,6 +164,10 @@ dialog::backdrop { background: rgba(1, 10, 23, .79); }
 .art img { width: 100%; height: min(68vh, 640px); object-fit: contain; }
 .viewer figcaption { padding: 62px var(--frame) 36px; }
 .viewer .artist { color: var(--accent); font: 600 clamp(14px, 1.4vw, 17px)/1.4 Golos, sans-serif; }
+.viewer .person { justify-content: flex-start; gap: .8em; }
+.viewer .portrait { width: 3.6em; }
+.viewer .person-name { color: var(--ink); font-size: 1.12em; }
+.viewer .artist time { display: block; font-size: .88em; color: var(--accent); }
 dialog h2 { font: var(--modal-title); font-size: clamp(32px, 3.8vw, 50px); text-wrap: balance; }
 .viewer h2 { margin: 14px 0 20px; }
 dialog p { font: 400 clamp(16px, 1.4vw, 18px)/1.5 Golos, sans-serif; }
@@ -140,7 +176,7 @@ dialog p { font: 400 clamp(16px, 1.4vw, 18px)/1.5 Golos, sans-serif; }
 .signup-info p { margin: 20px auto 28px; max-width: 30ch; text-wrap: balance; }
 .signup-info .cta { font-size: 16px; padding: 1em 1.4em; }
 @media (hover: hover) {
-  .lesson:hover img { transform: scale(1.055); }
+  .lesson:hover .picture img { transform: scale(1.055); }
   .cta:hover { filter: brightness(1.07); transform: translateY(-2px); box-shadow: 0 5px 16px #30180024; }
   .dismiss:hover, .pager button:hover { color: var(--button-ink); background: var(--button); }
 }
@@ -151,6 +187,7 @@ dialog p { font: 400 clamp(16px, 1.4vw, 18px)/1.5 Golos, sans-serif; }
   .viewer figure { display: block; }
   .art img { height: 43vh; height: 43dvh; }
   .viewer figcaption { text-align: center; padding: 18px 18px 22px; }
+  .viewer .person { justify-content: center; }
   .viewer h2 { font-size: 31px; margin: 6px 0 10px; }
   .viewer .description { font-size: 15px; }
   .pager { justify-content: center; margin-top: 16px; }
