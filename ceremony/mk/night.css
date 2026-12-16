@@ -62,8 +62,14 @@ body { font-family: 'Times New Roman', serif; }
   font: 520 2.28cqw/1.05 var(--display);
   text-shadow: 0 1px 5px #020e24;
 }
-.school-mark { flex: none; width: clamp(44px, 5cqw, 70px); }
-.school-mark img { width: 100%; height: auto; filter: brightness(0) invert(1) drop-shadow(0 1px 5px #03163099); }
+.school-mark {
+  flex: none;
+  width: clamp(83px, 8.3cqw, 118px);
+  background: #fff;
+  border-radius: 17% / 19%;
+  box-shadow: 0 0 0 1px #e7bd72, 0 3px 14px #020e2466;
+}
+.school-mark img { width: 100%; height: auto; }
 .masthead::after {
   content: "";
   height: 1px;
@@ -385,7 +391,7 @@ h1::after {
 }
 @media (max-width: 700px) {
   .masthead { inset: 3.2cqw 4cqw auto; font-size: max(13px,3.8cqw); gap: 2cqw; }
-  .school-mark { width: clamp(40px, 11cqw, 52px); }
+  .school-mark { width: clamp(66px, 18.5cqw, 86px); margin-bottom: clamp(-28px, -6.5cqw, -20px); }
   .scenery img { aspect-ratio: 2/3; }
   .invitation { padding-top: 84cqw; }
   .invitation::before { width: 8.5cqw; top: 45.5cqw; }
