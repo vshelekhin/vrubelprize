@@ -11,9 +11,9 @@
   <link rel="preload" href="../assets/fonts/cormorant-garamond-cyrillic-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/cormorant-garamond-cyrillic-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../common.css?v=1216b">
-  <link rel="stylesheet" href="../night.css?v=1216b">
+  <link rel="stylesheet" href="../night.css?v=1216c">
   <script src="../program.js?v=1216b" defer></script>
-  <script src="../registration.js" defer></script>
+  <script src="./signup.js?v=1216c" defer></script>
 </head>
 <body>
   <main>
@@ -31,10 +31,16 @@
           <p class="date"><time datetime="2026-12-20T13:00:00+03:00">20 декабря<span class="dot"> · </span><span>13:00 мск</span></time><span class="dot"> · </span><span>Онлайн</span></p>
           <h1 id="main-title"><span>Акварельное</span> <em>воскресенье</em></h1>
           <p class="intro">5 мастер-классов <span>с художниками школы</span> <span>«Собака-Рисовака»</span></p>
-          <form class="signup" data-registration="top" method="dialog" novalidate aria-label="Запись на мастер-классы">
-          <input type="email" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="254" inputmode="email">
-          <button type="submit" class="cta" aria-haspopup="dialog">Записаться на мастер-классы</button>
-        </form>
+          <form class="signup" data-registration="top" method="post" action="https://sobakarisovaka24.ru/pl/lite/block-public/process-html?id=2269297014" aria-label="Запись на мастер-классы" aria-describedby="consent-top">
+            <input type="hidden" name="formParams[setted_offer_id]" value="">
+            <input type="hidden" name="formParams[willCreatePaidDeal]" value="">
+            <input type="hidden" name="requestTime" value="1797423555">
+            <input type="hidden" name="requestSimpleSign" value="df29aa8c4f97697e7bcc2bdec7d1426f">
+            <input type="hidden" name="isHtmlWidget" value="1">
+            <input type="email" name="formParams[email]" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="60" pattern=".+@.+\..+" title="Введите адрес в формате name@example.ru" inputmode="email" required>
+            <button type="submit" class="cta">Записаться на мастер-классы</button>
+          </form>
+          <p class="consent" id="consent-top">Нажимая на кнопку, вы даёте согласие на обработку <a href="https://sobakarisovaka24.ru/cms/system/legal" target="_blank" rel="noopener">персональных данных</a>.</p>
         </div>
       </div>
       <div class="dedication">
@@ -48,7 +54,7 @@
           <p>Время московское</p>
         </div>
         <ul class="classes" aria-label="Расписание мастер-классов"></ul>
-        <noscript>Чтобы посмотреть программу и записаться, включите JavaScript в браузере.</noscript>
+        <noscript>Чтобы посмотреть программу, включите JavaScript в браузере.</noscript>
       </div>
     </section>
     <section class="closing" aria-labelledby="end-title">
@@ -56,10 +62,16 @@
 
         <h2 class="closing-title" id="end-title"><span>Акварельное</span> <em>воскресенье</em></h2>
         <p class="date"><time datetime="2026-12-20T13:00:00+03:00">20 декабря · 13:00 мск</time></p>
-        <form class="signup" data-registration="bottom" method="dialog" novalidate aria-label="Запись на мастер-классы">
-          <input type="email" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="254" inputmode="email">
-          <button type="submit" class="cta" aria-haspopup="dialog">Записаться на мастер-классы</button>
+        <form class="signup" data-registration="bottom" method="post" action="https://sobakarisovaka24.ru/pl/lite/block-public/process-html?id=2269297014" aria-label="Запись на мастер-классы" aria-describedby="consent-bottom">
+          <input type="hidden" name="formParams[setted_offer_id]" value="">
+          <input type="hidden" name="formParams[willCreatePaidDeal]" value="">
+          <input type="hidden" name="requestTime" value="1797423555">
+          <input type="hidden" name="requestSimpleSign" value="df29aa8c4f97697e7bcc2bdec7d1426f">
+          <input type="hidden" name="isHtmlWidget" value="1">
+          <input type="email" name="formParams[email]" placeholder="Ваш email" aria-label="Ваша электронная почта" autocapitalize="off" autocomplete="email" maxlength="60" pattern=".+@.+\..+" title="Введите адрес в формате name@example.ru" inputmode="email" required>
+          <button type="submit" class="cta">Записаться на мастер-классы</button>
         </form>
+        <p class="consent" id="consent-bottom">Нажимая на кнопку, вы даёте согласие на обработку <a href="https://sobakarisovaka24.ru/cms/system/legal" target="_blank" rel="noopener">персональных данных</a>.</p>
       </div>
     </section>
   </main>
@@ -79,12 +91,6 @@
         </div>
       </figcaption>
     </figure>
-  </dialog>
-  <dialog class="signup-info" aria-labelledby="signup-title">
-    <button class="dismiss" type="button" aria-label="Закрыть" autofocus></button>
-    <h2 id="signup-title">Запись откроется чуть позже</h2>
-    <p>А пока выберите, что хотите нарисовать 20 декабря.</p>
-    <a class="cta" href="#programme">Посмотреть программу</a>
   </dialog>
 </body>
 </html>
