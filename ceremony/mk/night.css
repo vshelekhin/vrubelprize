@@ -233,67 +233,105 @@ h1::after {
   width: 5.2cqw;
   height: 1px;
 }
-.ceremony {
-  position: relative;
-  isolation: isolate;
+.ceremony { background: #030e20; border-block: 1px solid #eabb6873; }
+.ceremony .mk-stage {
+  container-type: inline-size;
+  max-width: 1440px;
+  margin: 0 auto;
+  background: #030e20 url(assets/stage.webp) center / 100% 100% no-repeat;
+  color: #fff9ee;
   text-align: center;
-  background: radial-gradient(ellipse at 50% 40%,#113761 0%,#082345 44%,#04152d 85%);
 }
-.ceremony .wrap { padding: clamp(32px,3.8vw,56px) 5% clamp(34px,4vw,58px); }
-.ceremony::before, .ceremony::after {
-  position: absolute;
-  content: "";
-  pointer-events: none;
-  z-index: -1;
-  width: min(27%,392px);
-  inset: 0 auto 0 max(0px,50% - 720px);
-  background:
-    url(assets/star.svg) 29% 42% / 10% auto no-repeat,
-    url(assets/star.svg) 60% 21% / 4% auto no-repeat,
-    url(assets/star.svg) 65% 70% / 5% auto no-repeat,
-    url(assets/star.svg) 15% 80% / 3% auto no-repeat,
-    radial-gradient(ellipse at 30% 43%,#ffb85024,transparent 34%);
-  filter: drop-shadow(0 0 7px #ffbc4c8c);
-}
-.ceremony::after { left: auto; right: max(0px,50% - 720px); transform: rotate(180deg); }
 .ceremony time {
   display: flex;
-  align-items: center;
   justify-content: center;
-  gap: .8em;
-  color: #ffce78;
-  font: 500 clamp(20px,2.38cqw,31px)/1.15 Golos,Arial,sans-serif;
+  align-items: center;
+  gap: 1.15cqw;
+  margin: 0;
+  padding: 6.35cqw 0 0;
+  color: #ffda8b;
+  font: 600 1.88cqw/1.2 Golos, Arial, sans-serif;
   letter-spacing: .13em;
   text-transform: uppercase;
 }
+.ceremony time span { font-size: .9em; }
 .ceremony time::before, .ceremony time::after {
   content: "";
-  width: min(24cqw,308px);
-  height: .9em;
-  background: url(assets/star.svg) right center / auto 100% no-repeat,
-    linear-gradient(90deg,transparent,#ffcc77) left center / calc(100% - .45em) 1px no-repeat;
+  margin: 0 .65cqw;
+  width: 11.6cqw;
+  height: 1px;
+  background: #efc272ab;
 }
-.ceremony time::after { transform: scaleX(-1); }
 .ceremony h2 {
-  margin: .22em auto .4em;
-  font: 550 clamp(35px,5.6cqw,78px)/.98 var(--display);
-  letter-spacing: -.025em;
-  text-wrap: balance;
+  display: block;
+  max-width: none;
+  padding: 0;
+  margin: .65cqw auto 0;
+  color: #fff9ee;
+  font: 580 5.82cqw/1.04 Cormorant, Georgia, serif;
+  letter-spacing: -.022em;
+  text-transform: none;
 }
-.ceremony h2 em { display: block; color: var(--accent); font-weight: 540; font-size: 1.17em; line-height: .96; }
+.ceremony h2 em {
+  display: block;
+  color: #ffda8b;
+  font: italic 560 7.44cqw/.83 Cormorant, Georgia, serif;
+  transform: skewX(-6deg);
+  letter-spacing: -.017em;
+}
+.ceremony h2::after {
+  content: "";
+  display: block;
+  width: 27cqw;
+  height: 1.65cqw;
+  margin: 1.05cqw auto .86cqw;
+  background: url(assets/flourish.svg) center / 100% 100% no-repeat;
+}
 .ceremony p {
-  max-width: 32em;
-  margin-inline: auto;
-  font: clamp(18px,2cqw,27px)/1.32 'Times New Roman',serif;
+  margin: 0 auto;
+  max-width: 73cqw;
+  font: 420 max(16px,2cqw)/1.34 Golos, Arial, sans-serif;
+  color: #fff9ee;
   text-wrap: balance;
 }
-.ceremony .host { color: #ffda95; font-style: italic; margin-top: .5em; }
-.ceremony .access { margin-top: 1.3em; font: clamp(13px,1.3cqw,16px)/1.4 Golos,Arial,sans-serif; color: #dae4f6; }
-@media (max-width: 700px) {
-  .ceremony h2 { font-size: clamp(33px,9.5cqw,49px); margin-block: .4em .6em; }
-  .ceremony::before, .ceremony::after { display: none; }
-  .ceremony p { max-width: 22em; }
-  .ceremony time::before, .ceremony time::after { width: 18cqw; }
+.ceremony .mk-stage-host {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.7cqw;
+  margin: 1.08cqw auto 0;
+  text-align: left;
+  font: 580 3.25cqw/1.06 Cormorant, Georgia, serif;
+  letter-spacing: -.012em;
+  color: #fff9ee;
+}
+.ceremony .mk-stage-host img { display: block; width: 9.1cqw; height: auto; }
+.ceremony .mk-stage-host span {
+  display: block;
+  margin: 0 0 .54cqw .13cqw;
+  font: 540 max(11px,1.21cqw)/1.25 Golos, Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: .24em;
+  color: #ffda8b;
+}
+.ceremony .mk-stage-access {
+  margin-top: 1.28cqw;
+  padding-bottom: 6cqw;
+  font: 400 max(13px,1.44cqw)/1.4 Golos, Arial, sans-serif;
+  color: #d9e3ef;
+}
+@media (max-width: 760px) {
+  .ceremony time { font-size: clamp(13px,3.8cqw,20px); gap: 2cqw; letter-spacing: .08em; padding-top: max(47px,11cqw); }
+  .ceremony time::before, .ceremony time::after { display: none; }
+  .ceremony h2 { font-size: clamp(29px,8.6cqw,53px); max-width: 74cqw; margin-top: 3cqw; line-height: .96; }
+  .ceremony h2 em { font-size: clamp(36px,11cqw,70px); margin-top: 1.4cqw; }
+  .ceremony h2::after { width: 42cqw; height: 3cqw; margin: 2.8cqw auto 3cqw; }
+  .ceremony p { font-size: clamp(15px,4cqw,21px); max-width: 75cqw; line-height: 1.4; }
+  .ceremony p br { display: none; }
+  .ceremony .mk-stage-host { gap: 3cqw; margin-top: 4.5cqw; font-size: clamp(23px,6.35cqw,36px); }
+  .ceremony .mk-stage-host span { font-size: clamp(10px,2.7cqw,14px); margin-bottom: 1cqw; }
+  .ceremony .mk-stage-host img { width: clamp(60px,17cqw,96px); }
+  .ceremony .mk-stage-access { margin-top: 4cqw; padding-bottom: max(56px,12cqw); font-size: clamp(13px,3.3cqw,16px); }
 }
 .closing {
   position: relative;
