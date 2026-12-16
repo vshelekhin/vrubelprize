@@ -65,7 +65,10 @@
     card.href = artwork(item, true);
     card.setAttribute('aria-haspopup', 'dialog');
     card.innerHTML = `
-      <span class="picture"><img alt="" src="${artwork(item)}" loading="lazy"></span>
+      <picture class="picture">
+        <source media="(max-width: 700px) and (min-resolution: 1.3dppx), (max-width: 940px) and (pointer: coarse) and (min-resolution: 1.3dppx)" srcset="${artwork(item, true)}">
+        <img alt="" src="${artwork(item)}" loading="lazy">
+      </picture>
       <time datetime="2026-12-20T${item.time}:00+03:00">${item.time}</time>
       <h3>${item.title.replace(' ', ' <br>')}</h3>
       <span class="byline">${presenter(item)}</span>`;

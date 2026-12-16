@@ -192,6 +192,12 @@ dialog p { font: 400 clamp(16px, 1.4vw, 18px)/1.5 Golos, sans-serif; }
   .viewer .description { font-size: 15px; }
   .pager { justify-content: center; margin-top: 16px; }
 }
+@media (max-width: 700px), (max-width: 940px) and (pointer: coarse) {
+  .classes { flex-direction: column; flex-wrap: nowrap; align-items: center; }
+  .lesson h3 br { display: none; }
+  .byline .person-name { width: auto; }
+  .byline .person { gap: .6em; }
+}
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; }
 }

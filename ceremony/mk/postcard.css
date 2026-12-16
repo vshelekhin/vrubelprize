@@ -261,14 +261,6 @@ h1::after { position: relative; top: .48cqw; }
   .programme-header h2 { font-size: 8.42cqw; }
   .programme-header p { font-size: 4.36cqw; margin-top: 2.4cqw; border: 0; padding: 0; }
   .programme-header::after { display: none; }
-  .classes { gap: 10cqw 2cqw; padding-bottom: 10cqw; }
-  .classes li { width: 45.9cqw; }
-  .lesson { padding: 7cqw 2.4cqw 7.2cqw; }
-  .lesson::before { width: 20cqw; top: -5.8cqw; }
-  .picture { border-radius: 1.9cqw; }
-  .lesson time { font-size: 7.9cqw; margin-top: 2.2cqw; }
-  .lesson h3 { font-size: 6.42cqw; margin-top: 1.3cqw; }
-  .byline { font-size: 3.95cqw; margin-top: 2.75cqw; }
   .closing .wrap { padding: 6cqw 0 7.7cqw; }
   .closing::before { background-size: 9vw 115%; height: 5.2vw; }
   .closing-title { font-size: 9.1cqw; margin: 1cqw 0 0 4cqw; }
@@ -277,4 +269,16 @@ h1::after { position: relative; top: .48cqw; }
   .closing .wrap::before, .closing .wrap::after { display: none; }
   .sheep { width: 46cqw; right: -8.7cqw; top: 4cqw; mask-image: linear-gradient(black 80%,transparent); }
   .closing .signup { margin-top: 6.5cqw; }
+}
+@media (max-width: 700px), (max-width: 940px) and (pointer: coarse) {
+  .programme-header { padding-bottom: 54px; }
+  .classes { gap: 56px; padding-bottom: 48px; }
+  .classes li { width: min(92cqw, 430px); }
+  .lesson { padding: 11% 5% 10%; }
+  .lesson::before { width: 32%; top: max(-40px, -8.8cqw); }
+  .picture { border-radius: 12px; aspect-ratio: .77; }
+  .samolinov .picture { aspect-ratio: 1; }
+  .lesson time { font-size: clamp(33px, 9.4cqw, 44px); margin-top: 14px; }
+  .lesson h3 { font-size: clamp(26px, 7.2cqw, 34px); margin-top: 6px; }
+  .byline { font-size: clamp(17px, 4.7cqw, 21px); margin-top: 14px; }
 }

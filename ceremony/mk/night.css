@@ -298,12 +298,6 @@ h1::after {
   .programme h2 { width: 93%; font-size: 8.6cqw; gap: 3cqw; }
   .programme-header p { margin: 7px 0 19px; font-size: 14px; }
   .programme::before { background: none; }
-  .classes { gap: 26px 3.1cqw; padding-bottom: 35px; }
-  .classes li { width: min(43.6cqw, 206px); }
-  .lesson time { font-size: clamp(26px,7.3cqw,33px); margin: 8px 0 0; }
-  .lesson h3 { font-size: clamp(18px,5.4cqw,26px); margin-top: 6px; max-width: 95%; }
-  .byline { font-size: clamp(14px,4cqw,20px); }
-  .byline::before { width: 43px; margin: 10px auto 8px; }
   .closing .wrap { padding: 13cqw 0 10cqw; }
   .closing .wrap::before, .closing .wrap::after { background-size: auto 224%; width: 36%; opacity: .6; }
   .closing .wrap::before { background-position: 8% top; }
@@ -312,4 +306,12 @@ h1::after {
   .closing-title span { display: block; }
   .closing-title::before { width: 6.8cqw; top: -9.5cqw; }
   .closing .date { margin: 6cqw auto; }
+}
+@media (max-width: 700px), (max-width: 940px) and (pointer: coarse) {
+  .classes { gap: 36px; padding-bottom: 40px; }
+  .classes li { width: min(86cqw, 400px); }
+  .lesson time { font-size: clamp(32px, 9.4cqw, 42px); margin-top: 12px; }
+  .lesson h3 { font-size: clamp(26px, 7.2cqw, 34px); min-height: 0; margin-top: 6px; max-width: 100%; }
+  .byline { font-size: clamp(19px, 5.2cqw, 24px); }
+  .byline::before { width: 64px; margin: 13px auto 12px; }
 }
