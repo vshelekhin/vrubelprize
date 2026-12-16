@@ -65,9 +65,8 @@ body { font-family: 'Times New Roman', serif; }
 .school-mark {
   flex: none;
   width: clamp(83px, 8.3cqw, 118px);
-  background: #fff;
-  border-radius: 17% / 19%;
-  box-shadow: 0 0 0 1px #e7bd72, 0 3px 14px #020e2466;
+  background: url(assets/school-outline.svg) center / 100% 100% no-repeat;
+  filter: drop-shadow(0 2px 4px #010c2366);
 }
 .school-mark img { width: 100%; height: auto; }
 .masthead::after {
